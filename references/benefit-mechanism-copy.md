@@ -33,7 +33,7 @@
 
 - 直接写支持什么：`Ongoing support for cellular renewal*`。
 - 月份之间写递进（开始支持 → 持续支持 → 支持健康老化），不写“你会看到、感觉到”。
-- 同一个功效在不同图上换动词或角度，不重复同一句。
+- 同一个功效在不同图上换动词或角度，不重复同一句；各图的功效个数和顺序跟副图的好处清单一致，见 `conversion-copy.md` §7。
 
 | 不要写 | 要写成 |
 |---|---|
@@ -42,7 +42,31 @@
 | Helps your cells renew old parts* | Promotes healthy cellular renewal* |
 | Your cells renew their parts every day.（A+ 正文） | Daily [ingredient] helps support natural cellular renewal.* |
 
-A+ 正文可以写完整句：先写一句画面里的生活，再写一句成分支持什么。
+### 人物场景图的正文（一张一个功效）
+
+用户 2026-12-29 定下。画面已经有人物和场景，文字再讲一遍生活就啰嗦，几张都这样写还会变成一个套路。
+
+- **场景交给画面，正文直接讲成分和功效。** 主语是成分或好处，不用 You / Your 开头，不先铺一句顾客的生活。
+- **第一句：功效 + 一条新信息。** 几张图各带一条不同的信息，功效仍是主角。
+- **第二句：一句具体的好处**，把第一句的功效说得更贴近身体和日常（规则见表下）。备选不加这句。
+
+| 图 | 带什么信息 | 主文案第一句 | 主文案第二句（具体的好处） | 备选（一句功效 + 一句事实） |
+|---|---|---|---|---|
+| 第 1 张 | 含量 | Daily support for healthy cells, with [X] mg of [ingredient] in every serving.* | Helps maintain the cells the whole body relies on.* | Supports healthy cells every day.* [X] mg of [ingredient] per serving. |
+| 第 2 张 | 作用 | [Ingredient] helps activate a key protein in cells to support natural renewal.* | Promotes the body's own daily upkeep.* | Promotes healthy cellular renewal.* Made with [source] extract. |
+| 第 3 张 | 来源 | Healthy aging support that begins in the cells, with [ingredient] from [source].* | Supports an active lifestyle through the years.* | Supports healthy aging.* One daily serving of [N] softgels. |
+
+**第二句怎么写**（用户 2026-12-29）：
+- 动词开头（Helps maintain、Promotes、Supports），写好处落在身体或日常的哪里，不写人物正在做什么，也不写祝愿、口号。
+- **只把同一张图的功效说具体，不带出新功效。** 提高运动量、免疫、缓解压力、精力这类，没有本品依据就不写；用户举了这类例子时，保留句式，换成已定的功效，并说明原因。
+- 它也是功能声明：两句各带一个 `*`，图上要有 FDA 声明。
+- 碰到活动、体能边缘的句子（如 an active lifestyle）列入法规顾问确认项，并备一句更稳的替换。
+- 两句合计约 130 个字符以内，按原占位的行数核对；可能多出一行时写进改图要点。
+
+**共同要求**
+- 功效和作用换成本品有依据的，不照搬示范里的细胞和蛋白。
+- **开头错开：** 几张连起来读，不能都是同一个开头（You…、For…、[Ingredient] helps…）或同一个句型。
+- 备选里 `*` 紧跟功效那句，不放在事实句后面。
 
 ## 4. 产品优势图：事实 + 有什么不同
 
@@ -76,3 +100,5 @@ A+ 正文可以写完整句：先写一句画面里的生活，再写一句成�
 3. 每条有事实编号吗？
 4. 三个节点句式一致吗？
 5. 优势图的每个框读完，还会问“然后呢”吗？会就补上不同点。
+6. 理由图、功效轮播、月份图和副图的好处清单，功效个数和顺序对得上吗？
+7. 几张人物图的正文连起来读，开头和句型有没有重复？遮住画面只看文字，是在讲成分，还是在复述画面？

@@ -99,7 +99,7 @@ DISCLAIMER_EXEMPT = re.compile(r"not been evaluated by the food and drug adminis
 def claim_star(text):
     """True if text carries a structure/function asterisk (not just **bold** markup)."""
     stripped = re.sub(r"\*\*[^*]+\*\*", "", text)       # remove **bold**
-    stripped = re.sub(r"\*[^*\n]+\*", "", stripped)     # remove *accent*
+    stripped = re.sub(r"(?<!\S)\*(?!\s)[^*\n]+\*", "", stripped)     # remove *accent*, keep "Claim one.* Claim two.*"
     return "*" in stripped
 
 

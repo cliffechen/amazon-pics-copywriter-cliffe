@@ -40,7 +40,7 @@ INSTRUCTION = re.compile(
 )
 # **bold** / *italic* markup: on a Canva note every asterisk reads as a claim asterisk to be put on the image
 STYLE_MARKUP = re.compile(r"\*\*|^\*[^*\n]+\*$", re.M)
-CLAIM_STAR = re.compile(r"\*\s*$|\*\s*[.)]?\s*$")
+CLAIM_STAR = re.compile(r"(?<=[^\s*])\*(?=[\s.)]|$)")  # also mid-text: "Claim.* Fact." / "Claim one.* Claim two.*"
 
 
 def parse_pages(spec):
