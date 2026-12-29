@@ -55,7 +55,7 @@
 **限量**
 
 - 三连短句（Six Actives. Two Softgels. One Bottle.）和三项并列：一张图最多一处。
-- 否定对比如果是品牌签名句式（如品牌档案里的 Not more ___. Better ___.）或用户认可过的原句：每个读者版本整组最多一句，脚本超过一句即 FLAG。
+- 否定对比如果是品牌签名句式（如品牌档案里的 Not more ___. Better ___.）、用户认可过的原句，或产品优势图里说明来源差别的一句（`benefit-mechanism-copy.md` §4）：每个读者版本整组最多一句，脚本超过一句即 FLAG。
 - seamless、powerful、premium、clean 这类词：换成它代表的事实。
 - 一组图里各张的句子形状要有变化，不要每张都是“两个短句对仗”。
 
