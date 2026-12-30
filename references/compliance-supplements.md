@@ -31,4 +31,4 @@
 - 通用科普（如"肠道菌群转化因人而异"）可用，但只写定性结论，不引百分比；在事实页标"非listing"并附文献方向。
 - 成分机理只写"研究观察到 / studies suggest"，主语是成分，不写成本品的效果；成分的来源（如肠道转化）不等于功效方向（如肠道健康），后者需 listing 或用户依据。
 - Supplement Facts 格必须与实物标签逐字一致，学名种加词小写（Punica granatum）。
-- 审 Supplement Facts 图时顺带查：有官方每日参考值的营养素（维生素、矿物质，如 Vitamin E DV 15 mg）应标 %DV，不能标 †；软糖、粉剂等含糖或糖醇的剂型，通常要列 Calories / Total Carbohydrate / Sugars 或 Sugar Alcohol。发现问题写进③待确认，以实物标签和法规顾问意见为准，不自行改标签数字。
+- 审 Supplement Facts 图时顺带查：有官方每日参考值的营养素（维生素、矿物质，如 Vitamin E DV 15 mg）应标 %DV，不能标 †；软糖、粉剂等含糖或糖醇的剂型，通常要列 Calories / Total Carbohydrate / Sugars 或 Sugar Alcohol。发现问题写列入待确认，以实物标签和法规顾问意见为准，不自行改标签数字。
