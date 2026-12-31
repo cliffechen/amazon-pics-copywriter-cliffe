@@ -14,7 +14,7 @@ A+ 和品牌故事之外，listing 图库（主图＋最多 8 张副图/视频�
 #### 与 A+ 的写法差异
 
 1. **每张独立成立。** 买家跳着看，不能靠上一张承接；不用问句/转折句衔接，不做连图。
-2. **字更少。** 大标题 ≤2 行、≤45 字符（作用过程图的总览标题除外，见 `benefit-mechanism-copy.md` §2）；正文 ≤3 行。手机缩略图约 360px 宽，最小字号按设计稿 ≥28px。
+2. **字更少。** 大标题 ≤2 行、≤45 字符（两种除外：副图 1 的场景标题，见下文；作用过程图的总览标题，见 `benefit-mechanism-copy.md` §2）；正文 ≤3 行。手机缩略图约 360px 宽，最小字号按设计稿 ≥28px。
 3. **核心数字前置。** 每份剂量/规格在副图 1～2 张就出现，并始终带对象和份量（`700mg per 2-capsule serving`）。
 4. **叙事顺序（对标库归纳，随产品陌生程度调整）：** 身份＋一个数字 → 多利益 → 成分/来源 → 怎么用/温和 → 对照表 → 数字解释 → 场景 → 标签（查证放最后）。
 5. **对照表**：对照列按属性限定（如 “Without These Standards”），不写泛指 “Other brands / Other {成分}”；红叉改灰色短横，对照列文字灰色细字；每一行都要有事实编号。
@@ -22,6 +22,25 @@ A+ 和品牌故事之外，listing 图库（主图＋最多 8 张副图/视频�
 7. **食物/原料图**：如果标签写明来源（如 Punica granatum Peel Extract），可以直接指向来源；否则只作隐喻（同基线规则 6）。
 8. **FDA 声明按图放**：副图之间不共享，哪张有带 `*` 的句子，哪张底边就要放。首张副图若不想放小字，改用无功效的规格句。
 9. **主图不写。** 用户没给主图文件时，在 plan 里确认“主图为纯白底产品图，无文案”。
+
+#### 副图 1 的标题：好处 + 生活场景（用户 2026-12-31）
+
+副图 1 要让人一眼停下来。只写含量和规格太平，标题写成一句完整的话：**Support Your 开头，中间并列三件具体的事，用 with [Ingredient] 收尾。**
+
+| 写法 | 句式 |
+|---|---|
+| 好处 + 日常 + 生活方式 | Support Your [benefit 1], / Everyday [benefit 2], and / Active Lifestyle with [Ingredient].* |
+| 两个场景 + 一个好处 | Support Your Busy Workdays, / Active Weekends, and Everyday / [benefit] with [Ingredient].* |
+| 一个好处贯穿三个场景 | Support Your [benefit] / Through Work, Workouts, and / Family Time with [Ingredient].* |
+| 一天里的时段 + 好处 | Support Your Morning Routine, / Active Afternoons, and Everyday / [benefit] with [Ingredient].* |
+| 三个好处 | Support Your [benefit 1], / [benefit 2], and / [benefit 3] with [Ingredient].* |
+
+- **默认给 5 版**，每版一行，`slot` 写 `标题·第 N 版`，标出推荐哪一版。各版换角度，不是同一句换词。
+- 排 3 行，合计约 95 个字符以内。第 1 行斜体放大，最重要的词用强调色，写进 `slot`。扫描报标题过长的 WARN 时，确认手机上看得清即可。
+- 好处只用已定的功效。工作、锻炼、周末、家人是**场景**，不写成效果（例如提高运动能力、提升精力）；场景换成贴合本品人群和画面的。
+- 每版都带 `*`，图上要有 FDA 声明。待确认里加一条：先选定一版，场景说法请法规顾问一起看。
+- 标题没有含量时，把含量放进副图 1 的小字或副图 2，不要拖到更后面。
+- 图片方向表对副图 1 另有要求时，按方向表。
 
 #### 检查
 
