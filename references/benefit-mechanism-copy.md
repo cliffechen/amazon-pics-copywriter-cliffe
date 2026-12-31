@@ -1,31 +1,47 @@
-# 功效和作用过程的图上写法：大牌详情页式
+# 功效和作用过程的图上写法：标题短，正文讲明白
 
-用户 2026-12-29 定下的写法，取代之前“讲给 16 岁青年听”的科普写法（用户看过后认为不像保健品详情页）。管所有讲功效、讲作用过程、讲月份变化的图上短文案。附表「成分科普」仍按 `ingredient-eli5.md`。
+用户 2026-12-31 看过整组后定下的写法，和产品 QA 同一种文风：**标题、清单用短句，正文用完整的解释句。** 取代 2026-12-29 的“正文也用动词开头的短语”——短语只有结论，买家看不出原因。管所有讲功效、讲作用过程、讲来源和含量、讲月份变化的图上文案。附表「成分科普」仍按 `ingredient-eli5.md`。
 
-参照：几家美国大牌补剂官网的产品页（2026-12-29 查看）。只借结构，不抄原句。
+## 0. 整组图要答清四个问题
+
+写之前先排好每个问题由哪张图回答，写进 plan；写完遮住画面，只读文字，四个都要答得上：
+
+| 买家的疑问 | 讲什么 | 通常放在 |
+|---|---|---|
+| **我为什么要吃** | 这个成分是什么，身体和食物里哪里有 | 好处图的小标题、第 1 张人物图 |
+| **对我有什么好处** | 已定的功效，用完整的话说 | 好处清单、人物场景图 |
+| **原理是什么** | 它在身体里做什么，这件事又带来什么 | 作用过程图、第 2 张人物图 |
+| **为什么买你家** | 含量怎么算出来的，来源或类型有什么不同 | 含量图、产品优势图、成分来源图 |
+
+图片方向表另有安排时按方向表，但四个问题仍要有地方回答；答不了的（没有事实）告诉用户。
 
 ## 1. 共同规则
 
-1. **说成分做了什么、带来什么，不讲故事。** 不用钥匙和锁、拼图、“旧部件换新”这类比喻和拟人说法。
-2. **短语，不写完整的解释句。** 每条 3–7 个词，动词开头：Delivers、Helps activate、Supports、Promotes、Helps maintain。
-3. **用品类里的通行说法**：cellular renewal、healthy aging、at the cellular level。不自造说法，也不为了通俗绕开它们。
-4. **一条只讲一件事。** 能放本品的数字就放（`Delivers [X] mg of [ingredient]`）。
-5. **专业名词最多一个**，主文案写它是什么（a key protein in cells），具体的蛋白名、酶名放备选。
-6. **去掉虚词。** 节点和短语里不写可有可无的 your、that。
+1. **按位置分长短。**
+   - 标题、好处清单、图标、徽章、月份图：短句，动词开头（Supports、Promotes、Helps maintain）。
+   - 正文、小标题、成分说明：1–2 句完整的话，顺序是**是什么 → 做什么 → 有什么好处**。
+   - 副图在手机上很小，用精简版；A+ 用完整版。
+2. **术语当场解释。** 出现蛋白名、标准化、成分类型这类词，同一句里说明它是什么：`[protein name], a protein cells use to [what it does]`；`Standardized to 1% means every 100 mg of extract provides 1 mg`。解释不了的术语不写。一张图最多一个专业名词。
+3. **一条只讲一件事**，不为了显得丰富再补一句口号。
+4. **说事实和作用，不讲故事。** 不用钥匙和锁、拼图、“旧部件换新”这类比喻和拟人说法。
+5. **用品类里的通行说法**：cellular renewal、healthy aging、at the cellular level。
+6. **备选写成更短的一版**：版面放不下，或法规顾问不通过时能直接换上。
 7. 不写感叹号，不自问自答。
-8. **主文案、备选和 A+ 正文都按这套写。** 改掉一句时，把整份文案里意思相同的句子（含备选）一起搜出来改，不留到用户指出（用户 2026-12-29）。
+8. **改掉一句时**，把整份文案里意思相同的句子（含备选）一起搜出来改（用户 2026-12-29）。
+9. 正文变长后，把行数和要放大的文本框写进改图要点。
 
 ## 2. 作用过程图：含量 → 作用 → 好处
 
 标题先给结果，三个节点是一条链，抽掉一个就断：
 
-| 位置 | 写什么 | 示范（用户 2026-12-29 定稿的句式） |
-|---|---|---|
-| 标题 | 结果，或“成分 + 支持什么” | Healthy aging starts at the cellular level.* |
-| 节点 1 | 本品提供什么，带含量 | Delivers [X] mg of [ingredient] |
-| 节点 2 | 这个成分特有的作用 | Helps activate a key protein in cells* |
-| 节点 3 | 落到允许的功效 | Supports natural cellular renewal* |
+| 位置 | 写什么 | 示范 | 备选（短） |
+|---|---|---|---|
+| 标题 | 结果，或“成分 + 支持什么” | Healthy aging starts at the cellular level.* | How [ingredient] supports cellular renewal.* |
+| 节点 1 | 本品提供什么，带含量和来源 | [X] mg of [ingredient] from [source] extract | Delivers [X] mg of [ingredient] |
+| 节点 2 | 这个成分特有的作用，术语当场解释 | Helps activate [protein name], a protein cells use to [what it does]* | Helps activate a key protein in cells* |
+| 节点 3 | 落到允许的功效，说完整 | Supports the natural way cells maintain and renew themselves* | Supports natural cellular renewal* |
 
+- 每个节点 2–3 行。
 - 节点 2 必须是这个成分才有的事，先查清真实过程再写；换成别的成分也成立就重写。
 - 画面保留设计稿原有的节点样式，不加比喻小图。
 
@@ -40,33 +56,30 @@
 | Like a key in a lock, it turns the protein on* | Helps activate a key protein in cells* |
 | Cells keep swapping old parts for fresh ones* | Ongoing support for cellular renewal* |
 | Helps your cells renew old parts* | Promotes healthy cellular renewal* |
-| Your cells renew their parts every day.（A+ 正文） | Daily [ingredient] helps support natural cellular renewal.* |
 
 ### 人物场景图的正文（一张一个功效）
 
-用户 2026-12-29 定下。画面已经有人物和场景，文字再讲一遍生活就啰嗦，几张都这样写还会变成一个套路。
+画面已经有人物和场景，文字再讲一遍生活就啰嗦。
 
-- **场景交给画面，正文直接讲成分和功效。** 主语是成分或好处，不用 You / Your 开头，不先铺一句顾客的生活。
-- **第一句：功效 + 一条新信息。** 几张图各带一条不同的信息，功效仍是主角。
-- **第二句：一句具体的好处**，把第一句的功效说得更贴近身体和日常（规则见表下）。备选不加这句。
+- **场景交给画面，正文讲成分和功效。** 主语是成分或好处，不用 You / Your 开头。
+- **每张只讲清一件事**，1–2 句解释句，合计约 145 个字符以内（约 4 行）。取代 2026-12-29 的“功效句后再加一句具体的好处”。
 
-| 图 | 带什么信息 | 主文案第一句 | 主文案第二句（具体的好处） | 备选（一句功效 + 一句事实） |
-|---|---|---|---|---|
-| 第 1 张 | 含量 | Daily support for healthy cells, with [X] mg of [ingredient] in every serving.* | Helps maintain the cells the whole body relies on.* | Supports healthy cells every day.* [X] mg of [ingredient] per serving. |
-| 第 2 张 | 作用 | [Ingredient] helps activate a key protein in cells to support natural renewal.* | Promotes the body's own daily upkeep.* | Promotes healthy cellular renewal.* Made with [source] extract. |
-| 第 3 张 | 来源 | Healthy aging support that begins in the cells, with [ingredient] from [source].* | Supports an active lifestyle through the years.* | Supports healthy aging.* One daily serving of [N] softgels. |
+| 图 | 讲清什么 | 主文案 | 备选（一句功效 + 一句事实） |
+|---|---|---|---|
+| 第 1 张 | 是什么 | [Ingredient] is a natural compound found in human cells and in foods like [food]. It helps maintain healthy cells.* | Supports healthy cells every day.* [X] mg of [ingredient] per serving. |
+| 第 2 张 | 原理 | [Ingredient] helps activate [protein name], a protein cells use to [what it does]. This supports the natural way cells maintain and renew themselves.* | Promotes healthy cellular renewal.* Made with [source] extract. |
+| 第 3 张 | 好处怎么来 | Healthy aging starts with healthy cells. Each serving provides [X] mg of [ingredient] from [source] to support them.* | Supports healthy aging.* One daily serving of [N] softgels. |
 
-**第二句怎么写**（用户 2026-12-29）：
-- 动词开头（Helps maintain、Promotes、Supports），写好处落在身体或日常的哪里，不写人物正在做什么，也不写祝愿、口号。
-- **只把同一张图的功效说具体，不带出新功效。** 提高运动量、免疫、缓解压力、精力这类，没有本品依据就不写；用户举了这类例子时，保留句式，换成已定的功效，并说明原因。
-- 它也是功能声明：两句各带一个 `*`，图上要有 FDA 声明。
-- 碰到活动、体能边缘的句子（如 an active lifestyle）列入法规顾问确认项，并备一句更稳的替换。
-- 两句合计约 130 个字符以内，按原占位的行数核对；可能多出一行时写进改图要点。
+- 功效和作用换成本品有依据的，不照搬示范里的细胞和蛋白；“natural compound”“found in human cells”也要先查实。
+- 不带出清单里没有的功效。用户举了提高运动量、免疫、缓解压力这类例子而本品没有依据时，保留句式，换成已定的功效，并说明原因。
+- `*` 紧跟功效那句，图上要有 FDA 声明。
+- **开头错开：** 几张连起来读，不能都是同一个句型。
 
-**共同要求**
-- 功效和作用换成本品有依据的，不照搬示范里的细胞和蛋白。
-- **开头错开：** 几张连起来读，不能都是同一个开头（You…、For…、[Ingredient] helps…）或同一个句型。
-- 备选里 `*` 紧跟功效那句，不放在事实句后面。
+### 含量和标准化
+
+- 写清三个数的关系：提取物多少、标准化到多少、成分多少，都带份量基准。
+- 副图用一句：`[X] mg from [Y] mg of [source] extract in each [N]-softgel serving`。
+- A+ 用完整解释：`Standardized to [Z]% [ingredient], which means every 100 mg of extract provides [Z] mg. Each [Y] mg serving gives you [X] mg.` 写之前自己算一遍，三个数要对得上。
 
 ## 4. 产品优势图：事实 + 有什么不同
 
@@ -83,9 +96,21 @@
 - **选哪个不同：** 优先选买家在意的，从评论和反对意见里找（例如有人买完才发现是合成的）。
 - **只写能证实的不同：** 来源、原料、剂型、用法的差别可以写。更好、吸收更好、纯度更高、更有效，要有直接比较的依据才写；没有就只写到“不同”为止，并告诉用户为什么。
 - **比的是做法，不是对手：** 不点名品牌，不说 others，不贬低另一种做法，也不拿自家在卖的其他剂型作反例。
-- **写 not synthetic 这类话要有来源证明：** 没有用户确认就不写；有确认，也把原料来源文件列进上传前确认项。
+- **写来源、not synthetic 这类话要有来源证明：** 没有用户确认就不写；有确认，也把原料来源文件列进上传前确认项。
 - **句式错开：** not X 整组最多一句，留给最重要的框；其他框用 no ___ to ___、instead of ___。
-- 两行以内，不加解释性小字，不做科普。标题不写 our、different。
+- 一般两行；类型对比的框可以到三行。标题不写 our、different。
+
+### 类型对比（用户 2026-12-31）
+
+成分有不同来源或类型时（提取和合成、apo 型和普通型、不同的盐或形态），整组至少有一处讲清楚，通常放优势图的来源框，A+ 成分图再展开。
+
+1. **两种各是什么、怎么来的，本品是哪一种**，各用一句话：
+   - `Extracted from [food], a natural food source. Synthetic [ingredient] is made in a lab.`
+   - apo 型乳铁蛋白：`Apo-lactoferrin is lactoferrin with most of its iron removed.`
+2. **只讲区别，还是讲优势，看证据。** 有直接比较的人体研究，才写更好、更易吸收、更有效；没有就写到区别为止，让买家自己判断。
+3. **优先找可以算、可以查的区别**：有效成分占比（盐或化合物的重量里有多少是成分本身）、来源、过敏原、每份几粒。写含量差别前，先请工厂确认检测口径，确认前不上图。
+4. **对本品不利的一面也要知道**（例如来源本身就是过敏原），在成分表图和 QA 里如实写。
+5. 不点名品牌，不贬低另一种；自家也在卖另一种类型时，只介绍本品，不作对比。
 
 ## 5. 合规
 
@@ -95,10 +120,11 @@
 
 ## 6. 自检
 
-1. 放到大牌详情页里，像不像同一类话？像科普课就重写。
-2. 节点 2 换成别的成分还成立吗？
-3. 每条有事实编号吗？
-4. 三个节点句式一致吗？
-5. 优势图的每个框读完，还会问“然后呢”吗？会就补上不同点。
-6. 理由图、功效轮播、月份图和副图的好处清单，功效个数和顺序对得上吗？
-7. 几张人物图的正文连起来读，开头和句型有没有重复？遮住画面只看文字，是在讲成分，还是在复述画面？
+1. 遮住画面只读文字，第 0 节的四个问题都答得上吗？
+2. 第一次听说这个成分的人，读一遍就懂吗？有没有没解释的术语？
+3. 正文是完整的话，还是只有结论的短语？标题和清单有没有变长？
+4. 作用过程图的节点 2 换成别的成分还成立吗？成立就重写。
+5. 每条有事实编号吗？含量和标准化的数对得上吗？
+6. 优势图的每个框读完，还会问“然后呢”吗？成分有多种类型的，讲清本品是哪一种了吗？
+7. 理由图、功效轮播、月份图和副图的好处清单，功效个数和顺序对得上吗？
+8. 几张人物图的正文连起来读，句型有没有重复？

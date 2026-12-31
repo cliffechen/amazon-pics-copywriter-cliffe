@@ -20,7 +20,7 @@ amazon-pics-copywriter-cliffe/
 ├── references/
 │   ├── conflict-checklist.md       # 冲突检查 17 项
 │   ├── compliance-supplements.md   # 补剂合规包（新增：%DV 与糖醇的标签检查提醒）
-│   ├── benefit-mechanism-copy.md   # 2026-12-29 新：功效、作用过程、月份图的写法（大牌详情页式）
+│   ├── benefit-mechanism-copy.md   # 2026-12-31 更新：标题短、正文讲明白；四个问题；类型对比
 │   ├── aplus-qa.md                 # 2026-12-31 新：产品 QA 的选题、关键词、GEO 写法（每次必交）
 │   ├── market-research.md          # 2026-12-28 新：写方案前的市场调研，结论存档、下次复用
 │   ├── product-context.md          # 2026-10-13 新：产品上下文模板（每个产品一份，放本地工作区）
