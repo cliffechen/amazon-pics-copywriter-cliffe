@@ -1,6 +1,6 @@
 # 功效和作用过程的图上写法：标题短，正文讲明白
 
-用户 2026-12-31 看过整组后定下的写法，和产品 QA 同一种文风：**标题、清单用短句，正文用完整的解释句。** 取代 2026-12-29 的“正文也用动词开头的短语”——短语只有结论，买家看不出原因。管所有讲功效、讲作用过程、讲来源和含量、讲月份变化的图上文案。附表「成分科普」仍按 `ingredient-eli5.md`。
+用户 2026-12-31 看过整组后定下的写法，和产品 QA 同一种文风：**标题、清单用短句，正文用完整的解释句。** 取代 2026-12-29 的“正文也用动词开头的短语”——短语只有结论，买家看不出原因。管所有讲功效、讲作用过程、讲来源和含量、讲各阶段（Phase 1、2、3）的图上文案。附表「成分科普」仍按 `ingredient-eli5.md`。
 
 ## 0. 整组图要答清四个问题
 
@@ -18,7 +18,7 @@
 ## 1. 共同规则
 
 1. **按位置分长短。**
-   - 标题、好处清单、图标、徽章、月份图：短句，动词开头（Supports、Promotes、Helps maintain）。
+   - 标题、好处清单、图标、徽章、阶段图：短句，动词开头（Supports、Promotes、Helps maintain）。
    - 正文、小标题、成分说明：1–2 句完整的话，顺序是**是什么 → 做什么 → 有什么好处**。
    - 副图在手机上很小，用精简版；A+ 用完整版。
 2. **术语当场解释。** 出现蛋白名、标准化、成分类型这类词，同一句里说明它是什么：`[protein name], a protein cells use to [what it does]`；`Standardized to 1% means every 100 mg of extract provides 1 mg`。解释不了的术语不写。一张图最多一个专业名词。
@@ -32,23 +32,32 @@
 
 ## 2. 作用过程图：含量 → 作用 → 好处
 
-标题先给结果，三个节点是一条链，抽掉一个就断：
+标题是三个节点的总览，节点再逐个展开。节点通常是一条链，抽掉一个就断；一个节点对应一个功效时，三个节点并列，顺序跟好处清单一致：
 
 | 位置 | 写什么 | 示范 | 备选（短） |
 |---|---|---|---|
-| 标题 | 结果，或“成分 + 支持什么” | Healthy aging starts at the cellular level.* | How [ingredient] supports cellular renewal.* |
+| 标题 | 总览：成分和什么起作用 + 支持什么 | [Ingredient] works with your [A], [B], and [C] to support your daily health.* | Studies show [ingredient] interacts with [A], [B], and [C].*（条件见下） |
 | 节点 1 | 本品提供什么，带含量和来源 | [X] mg of [ingredient] from [source] extract | Delivers [X] mg of [ingredient] |
 | 节点 2 | 这个成分特有的作用，术语当场解释 | Helps activate [protein name], a protein cells use to [what it does]* | Helps activate a key protein in cells* |
 | 节点 3 | 落到允许的功效，说完整 | Supports the natural way cells maintain and renew themselves* | Supports natural cellular renewal* |
 
+- **标题写成总览**（用户 2026-12-31）：一句完整的话，依次点到三个节点里的内容，最后落到支持什么。读完标题就知道下面三点在讲什么。不用 `How [ingredient] Supports Your Daily Health` 这种没说内容的标题。
+  - 可以排 3–4 行，不受副图标题 ≤2 行、≤45 字符的限制；扫描报标题过长的 WARN 时，确认手机上看得清即可。
+  - 只写依据支持的作用；三个节点里有一个没有依据，就不写进标题。
+- **“研究显示”只放备选：** 主标题不提研究。备选可以写 `Studies show [ingredient] interacts with …`，只说研究观察到和什么起作用，不说达到什么效果，不写 clinically proven、scientifically proven。找不到对应文献就不写这一句；写了就在待确认里列上备文献和法规顾问确认，画面里不能有听诊器、白大褂这类像医生背书的元素。
 - 每个节点 2–3 行。
 - 节点 2 必须是这个成分才有的事，先查清真实过程再写；换成别的成分也成立就重写。
 - 画面保留设计稿原有的节点样式，不加比喻小图。
 
-## 3. 好处清单和月份图
+## 3. 好处清单和阶段图（Phase 1、2、3）
 
 - 直接写支持什么：`Ongoing support for cellular renewal*`。
-- 月份之间写递进（开始支持 → 持续支持 → 支持健康老化），不写“你会看到、感觉到”。
+- **讲坚持服用的时间线图，标签一律写 `PHASE 1`、`PHASE 2`、`PHASE 3`**（用户 2026-12-31），副图和 A+ 都一样，取代之前的 MONTH 1、2、3：
+  - 不写 Month、Week、Day，标题也不写 Month by Month、Over 3 Months；改写 `3 Phases of Daily [ingredient] Support.*`、`What [ingredient] Supports, Phase by Phase.*`。
+  - 图片方向表里举例写了 2 weeks、1 month、3 months，也按 Phase 写。图上不注明每个阶段是几周或几个月。
+  - alt 文本、备选和改图要点里的说法一起换。
+  - `90-day supply`、`3-month supply` 这类讲一瓶吃多久的用量事实不受影响，但不放进阶段图。
+- 阶段之间写递进（开始支持 → 持续支持 → 继续支持），每个阶段对应好处清单里的一个功效，不写“你会看到、感觉到”。没有找到功效分先后的依据时，列进上传前要确认的。
 - 同一个功效在不同图上换动词或角度，不重复同一句；各图的功效个数和顺序跟副图的好处清单一致，见 `conversion-copy.md` §7。
 
 | 不要写 | 要写成 |
@@ -126,5 +135,6 @@
 4. 作用过程图的节点 2 换成别的成分还成立吗？成立就重写。
 5. 每条有事实编号吗？含量和标准化的数对得上吗？
 6. 优势图的每个框读完，还会问“然后呢”吗？成分有多种类型的，讲清本品是哪一种了吗？
-7. 理由图、功效轮播、月份图和副图的好处清单，功效个数和顺序对得上吗？
+7. 理由图、功效轮播、阶段图和副图的好处清单，功效个数和顺序对得上吗？阶段图的标签是 PHASE 1、2、3，没有写周数或月数吗？
 8. 几张人物图的正文连起来读，句型有没有重复？
+9. 作用过程图的标题是三个节点的总览吗？主标题没有提研究吗？

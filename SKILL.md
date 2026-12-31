@@ -114,7 +114,7 @@ plan 包含：
 
 逐文字位写：新英文文案、备选一句、中文释义、事实编号、合规/设计备注。要点：
 - 先过 `references/conversion-copy.md` 的四个测试（换成分 / 主语 / 张力 / 场景）：合规只限制功效，不限制情绪；删掉功效词的地方要用处境、生活时刻、反差或数字换算补回说服力。不写钱字（pay、afford、price…），不贬低竞品，也不拿自家其他剂型做反例。
-- **标题短，正文讲明白**（用户 2026-12-31）：标题和好处清单用短句；正文用 1–2 句完整的解释句，顺序是“是什么 → 做什么 → 有什么好处”，术语当场解释，不打比方、不讲故事。整组要答清四个问题：为什么要吃、对我有什么好处、原理是什么、为什么买你家。成分有不同来源或类型时，讲清区别和本品是哪一种。产品优势图每个框写“事实 + 有什么不同”；没有直接比较的依据不写“更好”，不点名别的品牌。人物图场景交给画面，不用 You 开头。见 `references/benefit-mechanism-copy.md`。
+- **标题短，正文讲明白**（用户 2026-12-31）：标题和好处清单用短句；正文用 1–2 句完整的解释句，顺序是“是什么 → 做什么 → 有什么好处”，术语当场解释，不打比方、不讲故事。整组要答清四个问题：为什么要吃、对我有什么好处、原理是什么、为什么买你家。成分有不同来源或类型时，讲清区别和本品是哪一种。产品优势图每个框写“事实 + 有什么不同”；没有直接比较的依据不写“更好”，不点名别的品牌。人物图场景交给画面，不用 You 开头。讲坚持服用的时间线图，标签一律写 PHASE 1、PHASE 2、PHASE 3，不写月、周、天（用户 2026-12-31）。作用过程图的标题例外，写成三个节点的总览句，可以 3–4 行；“Studies show”只放备选（用户 2026-12-31）。见 `references/benefit-mechanism-copy.md`。
 - 标题写画面没说的那一半；写法按读者的认知阶段选（有据数字、痛点＋结果、状态变化、感受等，见 `references/reader-stages-and-hooks.md` §1–3）。每条反对意见至少在一张图上用事实回答，弱项如实写（含量只占每日参考值的 31%，就把 31% 写上）。
 - 去 AI 腔（`references/edit-sweeps.md` §3）：不写否定对比（Not X, Y）、否定清单、自问自答、铺垫句、套话，标题里不用破折号；三连短句一张图最多一处。两行 lockup 可以是两个短句，但必须过换牌测试：带本品特有的词或数字，或在该行写 `swap_ok` 理由（用户 2026-10-13）。
 - 事实不够就写 `[NEED: 缺什么]` 并列入待确认，不编。标签上没有服用说明时，不写 with breakfast 这类场景；评论里提到但没人确认的产品细节不上图。
@@ -175,7 +175,7 @@ Excel 的 sheet：说明 / 文案总表（含 LEN 字符数、差值公式）/ �
 python3 ${CLAUDE_SKILL_DIR}/scripts/scan_copy.py copy.json --forbid "1000mg,softgel,旧品牌名" [--supplement] [--listing]
 ```
 - 图片文案和 QA 两份 JSON 都要跑；QA 那份不加 `--listing`。再对一遍两份文件：含量、用法、见效时间、功效说法不能打架。
-- `--forbid` 填本次冲突表里"不应再出现"的词（错误剂量、错误剂型、占位品牌名、对标品牌名等）。
+- `--forbid` 填本次冲突表里"不应再出现"的词（错误剂量、错误剂型、占位品牌名、对标品牌名等）；有阶段图时，图片文案那份再加 `MONTH 1,MONTH 2,MONTH 3,month by month`。
 - 检查：禁用词、alt 超长、带星号功效句是否有 FDA 声明行、比占位原文长太多的字段；`voice: brand` 行若含数字/规格/认证词或与其他行有 4 词以上重复则 FLAG；所有行检查 A+ 政策词（价格/促销、buy now、now/new/limited、reviews/stars、guarantee/refund、best-selling/#1），命中即 FLAG；`marketing` 行另查恐吓措辞（FLAG）、A+ 行未填 `[N]`（FLAG）、站外行未填 `[N]`（WARN）、损失厌恶行缺反读（WARN）；`explainers` 行做同样的禁用词/恐吓/A+ 政策词检查；任何行出现 `meta.claims.blocked` 里的功效方向即 FLAG（没设 `meta.claims` 时 WARN）；`--listing` 另查残留中文占位（FLAG）和过长标题（WARN）。
 - 出了 Excel 时才做公式重算：先复制到 `/tmp` 再跑 xlsx skill 的 `recalc.py`（挂载目录下 LibreOffice 容易超时），确认 `total_errors: 0` 后复制回去。不要在同一条 bash 命令里 `pkill -f soffice`（会杀掉自身）。
 - 句式与档位（`references/edit-sweeps.md` §6）：自问自答、套话、否定清单、未解决的 `[NEED:`、lockup 两短句没过换牌测试、保守行出现敏感功效词，均 FLAG；否定对比每处 WARN，同一读者版本超过一句 FLAG；三连短句、短文案里的破折号、标题没有本品特有词为 WARN。
@@ -202,7 +202,7 @@ python3 ${CLAUDE_SKILL_DIR}/scripts/scan_copy.py copy.json --forbid "1000mg,soft
 - `references/brand-voice.md`：品牌调性位的洞察式品牌宣言写法、触发条件与禁区
 - `references/brand-profiles/`：品牌语气档案（每个品牌一份 `{品牌}.md`）；写该品牌任何模块前先读。`_disabled/` 子目录里的已停用，不读；恢复时把文件移回上一级
 - `references/persuasion-psychology.md`：营销话术 sheet——默认成分链路式损失厌恶；按需原理、A+ 红线与站外诚实要求
-- `references/benefit-mechanism-copy.md`：功效、作用过程、含量、类型对比、月份图的图上写法（标题短，正文讲明白；四个问题）
+- `references/benefit-mechanism-copy.md`：功效、作用过程、含量、类型对比、阶段图（Phase 1、2、3）的图上写法（标题短，正文讲明白；四个问题）
 - `references/aplus-qa.md`：产品 QA——选题、关键词、GEO 写法、合规、JSON 结构（每次必交）
 - `references/ingredient-eli5.md`：成分科普 sheet 的 ELI5 写法、主题顺序与合规
 - `references/dosage-form-excipients.md`：辅料与剂型 sheet——剂型识别、各剂型辅料角色、三个角度与证据红线

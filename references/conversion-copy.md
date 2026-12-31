@@ -68,7 +68,7 @@
 | 具体的生活时刻（标签写明可以这样吃时） | Take 2 Softgels / with Your Morning Coffee. |
 | 反差 | The Same 1,000 mg Every Day, / Whatever You Eat. |
 | 数字换算成生活 | 1 Bottle Lasts 45 Days. |
-| 用量里程碑（替代"几周见效"时间轴） | Day 1: Start with 2 softgels a day. / Day 45: Finish your first bottle. / Day 90: Finish your second bottle and keep your routine going. |
+| 坚持服用的阶段图（替代"几周见效"时间轴） | 标签写 PHASE 1、PHASE 2、PHASE 3，不写天、周、月，见 `benefit-mechanism-copy.md` §3 |
 | 把机制讲成人话（给刚了解的人） | Urolithin A Supports Cellular Health.\* + 一句 ELI5 的机制说明 |
 | 送礼位写收礼人 | A Urolithin A Gift Box / for Someone You Care About. |
 
@@ -80,7 +80,7 @@
 
 - **副图**：每张回答买家心里一个问题，按"我知道你了解过 → 为什么需要 → 它做什么\* → 为什么这么便宜 → 为什么可信 → 剂型 → 每天怎么吃 → 自己看标签"排。
 - **A+**：不重复副图的句子，讲深一层——食物靠不住 → 细胞里发生什么\* → 怎么坚持 → 里面有什么 →（可选）自家款怎么选。
-- **功效前后对应**（用户 2026-12-29）：副图的好处清单定下几个功效、什么顺序，后面分点讲功效的图（A+ 理由图、一张一个功效的人物轮播、月份图）就用同样的几个、同样的顺序。
+- **功效前后对应**（用户 2026-12-29）：副图的好处清单定下几个功效、什么顺序，后面分点讲功效的图（A+ 理由图、一张一个功效的人物轮播、Phase 1–3 阶段图）就用同样的几个、同样的顺序。
   - 一个理由或一张轮播只讲一个功效，不把其中一格整个换成来源、剂量，也不多出清单里没有的功效。来源、剂量可以在正文里陪衬功效，详细的放到专门讲成分的图。
   - 功效相同，句子不同：清单写 `Supports cellular renewal*`，理由图写 `Promotes healthy cellular renewal*`，轮播正文用 1–2 句解释句，每张只讲清一件事，场景交给画面，不用 You 开头（`benefit-mechanism-copy.md` §3）。
   - 改了清单里的一个功效，对应的图、备选、alt 文本和方案一起改。
