@@ -1,11 +1,11 @@
 ---
 name: amazon-pics-copywriter-cliffe
-description: 亚马逊图片文案编写（A+、品牌故事、listing主副图）：当用户给出设计稿构图（PNG/JPG，图中文字为占位符），并给出标签图、ASIN 或手动产品信息、可选《图片信息.xlsx》方向表和对标品牌文案库，要求逐个文字位写英文文案或审图时使用。链路：定事实 → 市场调研 → 看图列文字位 → 出逐图方案 → 用户确认 → 写 → 验证 → 交付 Markdown（要 Excel 时才出，可多版）。适配 Claude Code、Cursor、ZCode 及其他能读写文件、看图、跑 Python 的 agent。
+description: 亚马逊图片文案编写（A+、品牌故事、listing主副图）：当用户给出设计稿构图（PNG/JPG，图中文字为占位符），并给出标签图、ASIN 或手动产品信息、可选《图片信息.xlsx》方向表和对标品牌文案库，要求逐个文字位写英文文案、写 A+ QA 或审图时使用。链路：定事实 → 市场调研 → 看图列文字位 → 出逐图方案 → 用户确认 → 写 → 验证 → 交付图片文案和产品 QA 两份 Markdown（要 Excel 时才出，可多版）。适配 Claude Code、Cursor、ZCode 及其他能读写文件、看图、跑 Python 的 agent。
 ---
 
 # 亚马逊图片文案（A+ / Brand Story / Listing 主副图）
 
-把设计稿里的**每一个文字位**替换成以产品事实为依据的英文文案，交出一份美工能直接复制的 Markdown。支持三类图：A+ 模块图、品牌故事图、listing 图库的主图/副图。默认：美国站、英文文案＋中文释义、**只交付一份 Markdown**（用户 2026-12-28；要 Excel 或 Word 时才出）。
+把设计稿里的**每一个文字位**替换成以产品事实为依据的英文文案，交出一份美工能直接复制的 Markdown。支持三类图：A+ 模块图、品牌故事图、listing 图库的主图/副图。默认：美国站、英文文案＋中文释义、**每次交付两份 Markdown：图片文案＋产品 QA**（用户 2026-12-28、2026-12-31；要 Excel 或 Word 时才出）。
 
 不同 agent 的工具名不同，先读 `adapters/` 里对应的一份。
 
@@ -103,7 +103,7 @@ plan 包含：
 6. **合规方式**：识别品类；补剂/保健品启用 `references/compliance-supplements.md`；其他品类按基线规则＋品类常识，必要时提醒用户核对类目政策。
 7. **成分链路与功效方向**（补剂类）：每个主成分一条链路 `缺口 → 作用 → 年龄 → 生活结果`（带 F 编号）；本产品 allowed / blocked 功效方向；多成分时各成分的分工。（见 `references/ingredient-research.md`）
 8. **附表（默认都不写，用户点名才写）**（用户 2026-12-28）：「营销话术」16 条成分链路式损失厌恶（`references/persuasion-psychology.md`）；「成分科普」约 6–7 个 ELI5 主题（`references/ingredient-eli5.md`）；「辅料与剂型」按剂型从外壳/基质、辅料清单、辅料用途三个角度各写一版 headline + subheadline + 支撑卖点（`references/dosage-form-excipients.md`）。plan 里不用逐个问要不要。剂型和依据仍要写进事实底座。
-9. **交付格式**（默认只出一份 Markdown，不用问）与**每个文字位写几版**：默认 1 版＋备选一句。用户要多版时按两个维度给（用户 2026-10-13）：读者版本 A / B / C（每版是整组图的一个假设，写明写给谁、哪版是主版本——同一 ASIN 的图所有访客看到的都一样，不能按搜索词分图）；功效档位（先定本产品的敏感功效词，标准档里含敏感词的文字位另给一行 `【A·保守】`）。每版都进交付文件，写法见 `references/reader-stages-and-hooks.md` §6。
+9. **交付格式**（默认出图片文案和产品 QA 两份 Markdown，不用问；QA 在 plan 里只列拟写的题目，按 `references/aplus-qa.md` §2 选）与**每个文字位写几版**：默认 1 版＋备选一句。用户要多版时按两个维度给（用户 2026-10-13）：读者版本 A / B / C（每版是整组图的一个假设，写明写给谁、哪版是主版本——同一 ASIN 的图所有访客看到的都一样，不能按搜索词分图）；功效档位（先定本产品的敏感功效词，标准档里含敏感词的文字位另给一行 `【A·保守】`）。每版都进交付文件，写法见 `references/reader-stages-and-hooks.md` §6。
 10. **AskUserQuestion 选择题**（≤4题，推荐项放第一个；没有选择题工具的 agent 用编号选项列在对话里）：常见题目——品牌名写法、某张图的叙事角度、listing未覆盖的徽章/认证是否有证据。
 
 图多或有方向表时，把 plan 写成 `工作区/文案输出/{产品}_逐图方案_v{n}_{YYYYMMDD}.md`，对话里只给摘要和要用户定的事。
@@ -129,6 +129,10 @@ plan 包含：
 - 设计层面的问题（换Logo、换瓶身、他牌素材、标签重做、播放按钮等）写进 JSON 的 `issues`（带 `group`，交付时会列在那张图的“改图”里），不混在文案里。
 - `copy` 字段只放上图的字，任何"删除/保留/替换/KEEP/Optional"类指令都放 `issues`。
 
+### 第5b步：写产品 QA（每次都写）
+
+图片文案定稿后，按 `references/aplus-qa.md` 写不少于 12 条 QA（主推 10 条，分两个模块；备用 2 条），只写副图的批次也写。事实、功效说法和数字沿用图片文案；反对意见、低星评论和关键词直接用第 1、1b 步查到的，不重复查。用户单独要 QA 时，只做事实底座、关键词和这一步。
+
 ### 第6步：生成交付物
 
 先取本批交付的生成时间戳（12 小时制，如 `20261001_PM1030`），所有产物共用它：
@@ -143,6 +147,7 @@ python3 ${CLAUDE_SKILL_DIR}/scripts/build_xlsx.py --stamp-only
 
 ```bash
 python3 ${CLAUDE_SKILL_DIR}/scripts/build_md.py copy.json "工作区/文案输出/{产品}_图片文案_v{n}_{时间戳}.md"
+python3 ${CLAUDE_SKILL_DIR}/scripts/build_qa.py qa_copy.json "工作区/文案输出/{产品}_A+QA文案_v{n}_{时间戳}.md"
 python3 ${CLAUDE_SKILL_DIR}/scripts/build_xlsx.py copy.json "工作区/文案输出/{产品}_{类型}_v{n}_{时间戳}.xlsx"  # 用户要 Excel 时才跑
 ```
 
@@ -158,6 +163,8 @@ python3 ${CLAUDE_SKILL_DIR}/scripts/build_xlsx.py copy.json "工作区/文案输
 
 `build_md.py` 会逐张核对：有 `*` 却没有 FDA 声明、有声明却没有 `*`、Alt 超过 100 字符，都会 FLAG。
 
+QA 单独存一份 JSON（`{产品}_A+QA文案_v{n}_{时间戳}_copy.json`，结构见 `references/aplus-qa.md` §6）；`build_qa.py` 会查条数、字符数、问答成对和 FDA 声明。
+
 Excel 的 sheet：说明 / 文案总表（含 LEN 字符数、差值公式）/ 营销话术（有 `marketing` 时）/ 成分科普（有 `explainers` 时）/ 辅料与剂型（有 `excipients` 时）/ 钩子矩阵（有 `hooks` 时）/ 检查记录（有 `sweeps` 时）/ 设计修改清单 / 事实依据。文件名格式 `{ASIN}_{类型}_v{n}_{YYYYMMDD}_{AM|PM}{hhmm}.xlsx`，如 `B0XXXXXXXX_A+高级轮播文案_v1_20261001_PM1030.xlsx`。用户要 Word 时，用同一份 JSON 转换（先读 docx skill），文件名带同一个时间戳。
 
 ### 第7步：验证（必须）
@@ -167,6 +174,7 @@ Excel 的 sheet：说明 / 文案总表（含 LEN 字符数、差值公式）/ �
 ```bash
 python3 ${CLAUDE_SKILL_DIR}/scripts/scan_copy.py copy.json --forbid "1000mg,softgel,旧品牌名" [--supplement] [--listing]
 ```
+- 图片文案和 QA 两份 JSON 都要跑；QA 那份不加 `--listing`。再对一遍两份文件：含量、用法、见效时间、功效说法不能打架。
 - `--forbid` 填本次冲突表里"不应再出现"的词（错误剂量、错误剂型、占位品牌名、对标品牌名等）。
 - 检查：禁用词、alt 超长、带星号功效句是否有 FDA 声明行、比占位原文长太多的字段；`voice: brand` 行若含数字/规格/认证词或与其他行有 4 词以上重复则 FLAG；所有行检查 A+ 政策词（价格/促销、buy now、now/new/limited、reviews/stars、guarantee/refund、best-selling/#1），命中即 FLAG；`marketing` 行另查恐吓措辞（FLAG）、A+ 行未填 `[N]`（FLAG）、站外行未填 `[N]`（WARN）、损失厌恶行缺反读（WARN）；`explainers` 行做同样的禁用词/恐吓/A+ 政策词检查；任何行出现 `meta.claims.blocked` 里的功效方向即 FLAG（没设 `meta.claims` 时 WARN）；`--listing` 另查残留中文占位（FLAG）和过长标题（WARN）。
 - 出了 Excel 时才做公式重算：先复制到 `/tmp` 再跑 xlsx skill 的 `recalc.py`（挂载目录下 LibreOffice 容易超时），确认 `total_errors: 0` 后复制回去。不要在同一条 bash 命令里 `pkill -f soffice`（会杀掉自身）。
@@ -174,7 +182,7 @@ python3 ${CLAUDE_SKILL_DIR}/scripts/scan_copy.py copy.json --forbid "1000mg,soft
 
 ### 第8步：交付
 
-给出文件链接＋简短总结：叙事主线一句话、最关键的必改项（通常是标签/剂量/他牌素材）、仍待用户确认的事项。不长篇复述表格内容。接下来由美工改图；改好后用 `amazon-preupload-check` 做上传前检查，它默认会拦的功效方向里有本产品要写的，先告诉用户要放开哪几个。
+**图片文案和产品 QA 两份 Markdown 都生成了才算跑完**（用户明确说不要 QA 时除外）。给出两份文件链接＋简短总结：叙事主线一句话、最关键的必改项（通常是标签/剂量/他牌素材）、仍待用户确认的事项。不长篇复述表格内容。接下来由美工改图；改好后用 `amazon-preupload-check` 做上传前检查，它默认会拦的功效方向里有本产品要写的，先告诉用户要放开哪几个。
 
 本次如果调研了新成分（或复核了旧档案），按 `references/ingredients/_template.md` 存档或更新，只存用户在 plan 里确认过的结论，并告诉用户存了哪份档案。
 
@@ -195,6 +203,7 @@ python3 ${CLAUDE_SKILL_DIR}/scripts/scan_copy.py copy.json --forbid "1000mg,soft
 - `references/brand-profiles/`：品牌语气档案（每个品牌一份 `{品牌}.md`）；写该品牌任何模块前先读。`_disabled/` 子目录里的已停用，不读；恢复时把文件移回上一级
 - `references/persuasion-psychology.md`：营销话术 sheet——默认成分链路式损失厌恶；按需原理、A+ 红线与站外诚实要求
 - `references/benefit-mechanism-copy.md`：功效、作用过程、月份图的图上写法（大牌详情页式）
+- `references/aplus-qa.md`：产品 QA——选题、关键词、GEO 写法、合规、JSON 结构（每次必交）
 - `references/ingredient-eli5.md`：成分科普 sheet 的 ELI5 写法、主题顺序与合规
 - `references/dosage-form-excipients.md`：辅料与剂型 sheet——剂型识别、各剂型辅料角色、三个角度与证据红线
 - `references/market-research.md`：写方案前的市场调研——查什么、用什么工具、怎么存档复用
